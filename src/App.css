@@ -1,38 +1,94 @@
 .App {
   text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+  background: #0b132b;
+  color: #fff;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+button {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+  background: linear-gradient(135deg, #00e0ff, #0094ff);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.correct {
+  background: linear-gradient(135deg, #4caf50, #2e7d32) !important;
+  color: #fff;
+}
+
+.wrong {
+  background: linear-gradient(135deg, #e74c3c, #c0392b) !important;
+  color: #fff;
+}
+
+select, input {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 2px solid #0072ff;
+  font-size: 16px;
+  background: #181f2a;
+  color: #fff;
+  transition: 0.3s;
+}
+
+select:focus, input:focus {
+  outline: none;
+  border-color: #00c6ff;
+  box-shadow: 0 0 8px #00c6ff;
+}
+
+
+.question-card {
+  background: #1c2541;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 0 auto;
+  width: 400px;
+}
+
+.answers button {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #3a506b;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.answers button:hover {
+  background-color: #5bc0be;
+}
+
+.answers .selected {
+  background-color: #6fffe9;
+  color: #000;
+}
+
+.score {
+  margin-top: 20px;
+  font-size: 1.2em;
 }
